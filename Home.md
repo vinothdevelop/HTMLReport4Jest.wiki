@@ -68,4 +68,4 @@ The options below are specific to the reporter.
 
 ### Sample report
 
-![Sample report](artifacts/Report.png)
+![Sample report](https://github.com/contactvinoth89/HTMLReport4Jest/raw/main/artifacts/Report.png)
